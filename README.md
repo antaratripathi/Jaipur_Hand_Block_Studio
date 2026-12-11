@@ -21,7 +21,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173.
+
 
 ```bash
 npm run build     # type-check and build to dist/
